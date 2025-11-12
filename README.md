@@ -6,7 +6,5 @@
 **Javier Romero** - Ingeniero de Software HVAC  
 
 📧 **Email**: [jromero@keyter.es](mailto:jromero@keyter.es)  
-📱 **Móvil**: +34 690 13 68 73  
-💬 **Teams**: jromero@keyter.es  
 🐙 **GitHub**: [github.com/jromeroc99-rgb](https://github.com/jromeroc99-rgb)  
 
